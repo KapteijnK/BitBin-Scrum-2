@@ -113,7 +113,7 @@ Aan te raden is om de onderstaande applicatie versies te gebruiken:
 
 ### Bestanden & Overig
 
-- [Git Repository](https://github.com/NP-BIT-Dev/scrum-projecten-scrum-2-cohort-2025-sept-2026-group-2.git)
+- [Git Repository](https://github.com/KapteijnK/BitBin-Scrum-2)
 - Documentatie (Om stappen te volgen)
 
 ## Hoe run je BitBin
